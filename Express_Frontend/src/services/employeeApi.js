@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.API_BASE_URL;
+const API_BASE = 'https://employee-management-system-09bc.onrender.com';
 
 function extractErrorMessage(payload, status) {
   if (typeof payload?.error === 'string' && payload.error.trim()) {
