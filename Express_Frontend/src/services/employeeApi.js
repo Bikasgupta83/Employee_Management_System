@@ -1,4 +1,4 @@
-const API_BASE = (import.meta.env.API_BASE_URL ).replace(/\/+$/, '');
+const API_BASE = import.meta.env.API_BASE_URL;
 
 function extractErrorMessage(payload, status) {
   if (typeof payload?.error === 'string' && payload.error.trim()) {
